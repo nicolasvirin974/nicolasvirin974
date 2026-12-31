@@ -1,30 +1,32 @@
-# Nicolas Virin — ingénieur logiciel, La Réunion
+**English** · [Français](./README.fr.md)
 
-Je construis des systèmes IA qui agissent — avec preuve et gouvernance.
-Fondateur de **Zotbond** (OS IA des TPE) et **Luciole** (visibilité IA).
+# Nicolas Virin — software engineer, La Réunion
 
-📍 La Réunion · 🌐 [nicolasvirin.com/engineering](https://nicolasvirin.com/engineering) · 💼 [LinkedIn](https://www.linkedin.com/in/nicolasvirin)
+I build AI systems that act — with proof and governance.
+Founder of **Zotbond** (AI OS for small businesses) and **Luciole** (AI visibility).
 
-## Ce que je construis
+📍 La Réunion · 🌐 [nicolasvirin.com/engineering](https://nicolasvirin.com/en/engineering) · 💼 [LinkedIn](https://www.linkedin.com/in/nicolasvirin)
 
-- **Zotbond** — OS IA des TPE : MCP privé (27 outils, OAuth 2.1), Action Gateway gouverné (8 actions, approbation humaine, idempotence, audit), Laravel + Neon au noyau, Cloudflare en périphérie.
-- **Luciole** — mesure de la visibilité dans Google et les IA : 9 moteurs, fourchette à 95 %.
-- **Zotbond Lab** — études sourcées : baromètre 56 fiches, méthode publiée, dataset ouvert (CC BY 4.0).
+## What I build
 
-## Dépôts à voir
+- **Zotbond** — AI OS for small businesses: private MCP (27 tools, OAuth 2.1), governed Action Gateway (8 actions, human approval, idempotency, audit), Laravel + Neon core, Cloudflare at the edge.
+- **Luciole** — visibility measurement in Google and AI assistants: 9 engines, 95% range.
+- **Zotbond Lab** — sourced studies: 56-listing barometer, published method, open dataset (CC BY 4.0).
 
-- [zotbond-lab-barometre](https://github.com/nicolasvirin974/zotbond-lab-barometre) — dataset + scripts + méthode reproductible (56 fiches, 5 métiers, 3 communes)
-- [mcp-oauth21-demo](https://github.com/nicolasvirin974/mcp-oauth21-demo) — MCP + OAuth 2.1 (PKCE, consentement, refresh, révocation)
-- [action-gateway-pattern](https://github.com/nicolasvirin974/action-gateway-pattern) — une seule porte d'écriture pour les actions IA
+## Repositories to see
+
+- [zotbond-lab-barometre](https://github.com/nicolasvirin974/zotbond-lab-barometre) — dataset + scripts + reproducible method (56 listings, 5 trades, 3 towns)
+- [mcp-oauth21-demo](https://github.com/nicolasvirin974/mcp-oauth21-demo) — MCP + OAuth 2.1 (PKCE, consent, refresh, revocation)
+- [action-gateway-pattern](https://github.com/nicolasvirin974/action-gateway-pattern) — one governed write path for AI actions
 
 ## Stack
 
 Laravel · PHP 8.4 · PostgreSQL / Neon · Cloudflare Workers · MCP / JSON-RPC · TypeScript · DDD & Clean Architecture · Pest / PHPStan
 
-## Écrire & parler
+## Writing & talks
 
-- Notes d'ingénierie : [nicolasvirin.com/engineering](https://nicolasvirin.com/engineering)
-- Études : [zotbond.com/fr/etudes](https://zotbond.com/fr/etudes)
-- Contact : [formulaire](https://nicolasvirin.com/contact) · [hello@zotbond.com](mailto:hello@zotbond.com)
+- Engineering notes: [nicolasvirin.com/engineering](https://nicolasvirin.com/en/engineering)
+- Studies: [zotbond.com/etudes](https://zotbond.com/etudes)
+- Contact: [form](https://nicolasvirin.com/en/support) · [hello@zotbond.com](mailto:hello@zotbond.com)
 
-> Zéro chiffre inventé. Chaque chiffre publié est mesuré, daté et relié à sa méthode.
+> Zero invented figures. Every published figure is measured, dated and tied to its method.
