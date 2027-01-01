@@ -9,7 +9,7 @@ Fondateur de **Zotbond** (OS IA des TPE) et **Luciole** (visibilité IA).
 
 ## Ce que je construis
 
-- **Zotbond** — OS IA des TPE : MCP privé (27 outils, OAuth 2.1), Action Gateway gouverné (8 actions, approbation humaine, idempotence, audit), Laravel + Neon au noyau, Cloudflare en périphérie.
+- **Zotbond** — OS IA des TPE : MCP privé (28 outils, OAuth 2.1), Action Gateway gouverné (8 actions, approbation humaine, idempotence, audit), Laravel + Neon au noyau, Cloudflare en périphérie.
 - **Luciole** — mesure de la visibilité dans Google et les IA : 9 moteurs, fourchette à 95 %.
 - **Zotbond Lab** — études sourcées : baromètre 56 fiches, méthode publiée, dataset ouvert (CC BY 4.0).
 

@@ -9,7 +9,7 @@ Founder of **Zotbond** (AI OS for small businesses) and **Luciole** (AI visibili
 
 ## What I build
 
-- **Zotbond** — AI OS for small businesses: private MCP (27 tools, OAuth 2.1), governed Action Gateway (8 actions, human approval, idempotency, audit), Laravel + Neon core, Cloudflare at the edge.
+- **Zotbond** — AI OS for small businesses: private MCP (28 tools, OAuth 2.1), governed Action Gateway (8 actions, human approval, idempotency, audit), Laravel + Neon core, Cloudflare at the edge.
 - **Luciole** — visibility measurement in Google and AI assistants: 9 engines, 95% range.
 - **Zotbond Lab** — sourced studies: 56-listing barometer, published method, open dataset (CC BY 4.0).
 
